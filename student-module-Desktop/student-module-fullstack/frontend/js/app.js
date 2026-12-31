@@ -1,4 +1,4 @@
-const API_BASE = "https://YOUR-RENDER-URL.onrender.com/api";
+const API_BASE = "https://rahul-mete-student-placement-desktop.onrender.com/api";
 const SESSION_KEY = "ch_fullstack_session_v2";
 
 let session = JSON.parse(localStorage.getItem(SESSION_KEY) || "null"); // { role: 'student'|'admin', user: {...} }
