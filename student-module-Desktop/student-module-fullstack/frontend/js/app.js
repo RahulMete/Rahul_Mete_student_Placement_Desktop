@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "/api";
 const SESSION_KEY = "ch_fullstack_session_v2";
 
 let session = JSON.parse(localStorage.getItem(SESSION_KEY) || "null"); // { role: 'student'|'admin', user: {...} }
